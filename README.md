@@ -16,6 +16,6 @@ Founders of growing B2B SaaS companies (20–50 people) who are good at building
 
 **Elsewhere**
 
-[LinkedIn](https://www.linkedin.com/in/tahreemgfx/) · [Instagram](https://instagram.com/tahreemgfx) · [XoraMatrix](https://www.xoramatrix.com)
+[LinkedIn](https://www.linkedin.com/in/tahreemgfx/) · [XoraMatrix](https://www.xoramatrix.com)
 
 If your product is better than your brand, let's talk.
